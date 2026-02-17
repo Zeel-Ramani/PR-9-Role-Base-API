@@ -6,7 +6,7 @@ const sendEmail = async (data) => {
     port: 587,
     secure: false,
     auth: {
-      user: "khushalvaghasiya0@gmail.com",
+      user: "zeelramanai@gmail.com",
       pass: "nvdeewiixsnpoeyu",
     },
   });
